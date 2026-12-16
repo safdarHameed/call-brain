@@ -1,0 +1,21 @@
+Test Email - CallBrain
+===================================
+
+Hello!
+
+✅ SUCCESS! This is a test email to verify your email configuration is working correctly.
+
+Email Details:
+- From: {{fromEmail}}
+- To: {{toEmail}}
+- Provider: {{provider}}
+- Sent at: {{sentAt}}
+
+If you received this email, your email configuration is working properly!
+
+This test email was sent using the {{provider}} email provider.
+
+---
+CallBrain
+© 2024 CallBrain. All rights reserved.
+This is a test email - no action required. 

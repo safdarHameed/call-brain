@@ -1,0 +1,7 @@
+# Covers the case where both apps are pushed as one repository.
+# Each app also has its own .gitignore.
+.DS_Store
+node_modules/
+.env*
+!.env.example
+old-brand-assets/

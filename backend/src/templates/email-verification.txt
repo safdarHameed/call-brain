@@ -1,0 +1,17 @@
+Welcome to CallBrain!
+=====================================
+
+Hi {{toName}},
+
+Thank you for signing up for CallBrain! To complete your registration, please verify your email address by clicking the link below:
+
+{{verificationLink}}
+
+This verification link will expire in 24 hours.
+
+IMPORTANT: If you didn't create an account with CallBrain, you can safely ignore this email.
+
+---
+CallBrain
+© 2024 CallBrain. All rights reserved.
+This email was sent to {{toEmail}} 

@@ -1,0 +1,39 @@
+You're Invited to {{companyName}}!
+
+Hi {{clientName}},
+
+{{companyName}} has invited you to join their Voice Agent Platform. Your account has been created and you can log in using the credentials below.
+
+{{#if temporaryPassword}}
+Your Login Credentials:
+--------------------------------
+Email: {{clientEmail}}
+Temporary Password: {{temporaryPassword}}
+
+Please change your password after your first login for security.
+{{/if}}
+
+Log in here: {{inviteLink}}
+
+What you'll get access to:
+- AI-powered voice agents
+- Call analytics and insights
+- Appointment booking integration
+- And much more!
+
+{{#unless temporaryPassword}}
+Note: Log in with your existing credentials. If you forgot your password, please use the password reset feature on the login page.
+{{/unless}}
+
+{{#if footerText}}
+{{footerText}}
+{{/if}}
+
+{{#if supportEmail}}
+Need help? Contact us at {{supportEmail}}
+{{/if}}
+
+© {{year}} {{companyName}}. All rights reserved.
+
+This email was sent to {{clientEmail}}. If you didn't expect this invitation, you can safely ignore this email.
+

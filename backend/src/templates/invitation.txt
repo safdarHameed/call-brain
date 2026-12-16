@@ -1,0 +1,22 @@
+You're Invited to CallBrain!
+=========================================
+
+Hi {{toName}},
+
+You've been invited to join {{agencyName}} on CallBrain!
+
+What is CallBrain?
+A powerful platform for creating and managing AI voice agents with advanced features like phone number management, knowledge bases, and analytics.
+
+Click the link below to accept the invitation and get started:
+
+{{invitationLink}}
+
+This invitation will expire in 7 days.
+
+We're excited to have you on board!
+
+---
+CallBrain
+© 2024 CallBrain. All rights reserved.
+This email was sent to {{toEmail}} 

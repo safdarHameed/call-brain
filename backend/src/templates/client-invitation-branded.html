@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You're Invited!</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f5;
+    "
+  >
+    <table role="presentation" style="width: 100%; border-collapse: collapse">
+      <tr>
+        <td align="center" style="padding: 40px 20px">
+          <table
+            role="presentation"
+            style="
+              max-width: 600px;
+              width: 100%;
+              border-collapse: collapse;
+              background-color: #ffffff;
+              border-radius: 12px;
+              box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            "
+          >
+            <!-- Header with Logo -->
+            <tr>
+              <td
+                style="
+                  padding: 40px 40px 20px;
+                  text-align: center;
+                  border-bottom: 1px solid #e5e7eb;
+                "
+              >
+                {{#if logoUrl}}
+                <img
+                  src="{{logoUrl}}"
+                  alt="{{companyName}}"
+                  style="
+                    max-width: 180px;
+                    max-height: 60px;
+                    object-fit: contain;
+                  "
+                />
+                {{else}}
+                <h1
+                  style="margin: 0; font-size: 24px; font-weight: 700; color: {{primaryColor}};"
+                >
+                  {{companyName}}
+                </h1>
+                {{/if}}
+              </td>
+            </tr>
+
+            <!-- Main Content -->
+            <tr>
+              <td style="padding: 40px">
+                <!-- Welcome Message -->
+                <h2
+                  style="
+                    margin: 0 0 16px;
+                    font-size: 24px;
+                    font-weight: 600;
+                    color: #111827;
+                    text-align: center;
+                  "
+                >
+                  You're Invited! 🎉
+                </h2>
+
+                <p
+                  style="
+                    margin: 0 0 24px;
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #4b5563;
+                    text-align: center;
+                  "
+                >
+                  Hi {{clientName}},
+                </p>
+
+                <p
+                  style="
+                    margin: 0 0 24px;
+                    font-size: 16px;
+                    line-height: 1.6;
+                    color: #4b5563;
+                    text-align: center;
+                  "
+                >
+                  <strong>{{companyName}}</strong> has invited you to join their
+                  CallBrain. Your account has been created and you can log in using the credentials below.
+                </p>
+
+                <!-- Login Credentials Box -->
+                {{#if temporaryPassword}}
+                <div
+                  style="margin: 24px 0; padding: 24px; background-color: #f9fafb; border-radius: 8px; border: 2px solid {{primaryColor}};"
+                >
+                  <p
+                    style="
+                      margin: 0 0 16px;
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #374151;
+                      text-align: center;
+                    "
+                  >
+                    Your Login Credentials:
+                  </p>
+                  <table
+                    role="presentation"
+                    style="width: 100%; border-collapse: collapse; margin: 0 auto; max-width: 400px;"
+                  >
+                    <tr>
+                      <td
+                        style="
+                          padding: 8px 12px;
+                          background-color: #ffffff;
+                          border: 1px solid #e5e7eb;
+                          border-radius: 6px;
+                          font-size: 14px;
+                        "
+                      >
+                        <strong style="color: #6b7280; display: block; margin-bottom: 4px;">Email:</strong>
+                        <span style="color: #111827; font-family: monospace;">{{clientEmail}}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        style="
+                          padding: 8px 12px;
+                          background-color: #ffffff;
+                          border: 1px solid #e5e7eb;
+                          border-radius: 6px;
+                          font-size: 14px;
+                          margin-top: 8px;
+                        "
+                      >
+                        <strong style="color: #6b7280; display: block; margin-bottom: 4px;">Temporary Password:</strong>
+                        <span style="color: #111827; font-family: monospace; font-weight: 600;">{{temporaryPassword}}</span>
+                      </td>
+                    </tr>
+                  </table>
+                  <p
+                    style="
+                      margin: 16px 0 0;
+                      font-size: 12px;
+                      color: #9ca3af;
+                      text-align: center;
+                      font-style: italic;
+                    "
+                  >
+                    Please change your password after your first login for security.
+                  </p>
+                </div>
+                {{/if}}
+
+                <!-- CTA Button -->
+                <table
+                  role="presentation"
+                  style="width: 100%; border-collapse: collapse"
+                >
+                  <tr>
+                    <td align="center" style="padding: 20px 0">
+                      <a
+                        href="{{inviteLink}}"
+                        style="display: inline-block; padding: 14px 32px; background-color: {{primaryColor}}; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600; border-radius: 8px; transition: background-color 0.2s;"
+                      >
+                        Log In Now
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+
+                <!-- Additional Info -->
+                <div
+                  style="margin: 24px 0; padding: 20px; background-color: #f9fafb; border-radius: 8px; border-left: 4px solid {{primaryColor}};"
+                >
+                  <p
+                    style="
+                      margin: 0 0 8px;
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #374151;
+                    "
+                  >
+                    What you'll get access to:
+                  </p>
+                  <ul
+                    style="
+                      margin: 0;
+                      padding-left: 20px;
+                      font-size: 14px;
+                      line-height: 1.8;
+                      color: #6b7280;
+                    "
+                  >
+                    <li>AI-powered voice agents</li>
+                    <li>Call analytics and insights</li>
+                    <li>Appointment booking integration</li>
+                    <li>And much more!</li>
+                  </ul>
+                </div>
+
+                <!-- Note for resend (when no password) -->
+                {{#unless temporaryPassword}}
+                <div
+                  style="margin: 24px 0; padding: 16px; background-color: #fef3c7; border-radius: 8px; border-left: 4px solid #f59e0b;"
+                >
+                  <p
+                    style="
+                      margin: 0;
+                      font-size: 13px;
+                      line-height: 1.6;
+                      color: #92400e;
+                      text-align: center;
+                    "
+                  >
+                    <strong>Note:</strong> Log in with your existing credentials. If you forgot your password, please use the password reset feature on the login page.
+                  </p>
+                </div>
+                {{/unless}}
+
+                <!-- Link fallback -->
+                <p
+                  style="
+                    margin: 24px 0 0;
+                    font-size: 13px;
+                    line-height: 1.6;
+                    color: #9ca3af;
+                    text-align: center;
+                  "
+                >
+                  If the button doesn't work, copy and paste this link into your
+                  browser:
+                </p>
+                <p
+                  style="margin: 8px 0 0; font-size: 12px; line-height: 1.6; color: {{primaryColor}}; text-align: center; word-break: break-all;"
+                >
+                  {{inviteLink}}
+                </p>
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td
+                style="
+                  padding: 30px 40px;
+                  background-color: #f9fafb;
+                  border-top: 1px solid #e5e7eb;
+                  border-radius: 0 0 12px 12px;
+                "
+              >
+                {{#if footerText}}
+                <p
+                  style="
+                    margin: 0 0 16px;
+                    font-size: 14px;
+                    line-height: 1.6;
+                    color: #6b7280;
+                    text-align: center;
+                  "
+                >
+                  {{footerText}}
+                </p>
+                {{/if}}
+
+                <table
+                  role="presentation"
+                  style="width: 100%; border-collapse: collapse"
+                >
+                  <tr>
+                    <td align="center">
+                      {{#if website}}
+                      <a
+                        href="{{website}}"
+                        style="
+                          display: inline-block;
+                          margin: 0 8px;
+                          font-size: 13px;
+                          color: #6b7280;
+                          text-decoration: none;
+                        "
+                      >
+                        Website
+                      </a>
+                      {{/if}} {{#if supportEmail}}
+                      <a
+                        href="mailto:{{supportEmail}}"
+                        style="
+                          display: inline-block;
+                          margin: 0 8px;
+                          font-size: 13px;
+                          color: #6b7280;
+                          text-decoration: none;
+                        "
+                      >
+                        Support
+                      </a>
+                      {{/if}}
+                    </td>
+                  </tr>
+                </table>
+
+                <p
+                  style="
+                    margin: 16px 0 0;
+                    font-size: 12px;
+                    line-height: 1.6;
+                    color: #9ca3af;
+                    text-align: center;
+                  "
+                >
+                  © {{year}} {{companyName}}. All rights reserved.
+                </p>
+
+                <p
+                  style="
+                    margin: 8px 0 0;
+                    font-size: 11px;
+                    line-height: 1.6;
+                    color: #d1d5db;
+                    text-align: center;
+                  "
+                >
+                  This email was sent to {{clientEmail}}. If you didn't expect
+                  this invitation, you can safely ignore this email.
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
